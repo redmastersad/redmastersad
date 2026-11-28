@@ -7,9 +7,9 @@
 Hi! I'm **Mark** — studying **Creative Technologies** at **IADE (Lisbon)**.  
 Interested in **Game Development**, **Game Design**, and **Game Security**, and always open to interesting projects, internships, and opportunities.
 
-- 🎓 **Studying:** Creative Technologies @ IADE · Lisbon, Portugal
-- 🎮 **Focus:** Gameplay Programming · Systems & Level Design · Game Security / Anti-Cheat
-- 💬 **Open to:** Game Dev, Technical Design, Security, and Creative Tech roles
+- **Studying:** Creative Technologies @ IADE · Lisbon, Portugal
+-  **Focus:** Game Design · Systems & Level Design · Game Security / Anti-Cheat
+- **Open to:** Game Dev, Technical Design, Security, and Creative Tech roles
 
 ---
 
