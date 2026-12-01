@@ -30,6 +30,6 @@ Interested in **Game Development**, **Game Design**, and **Game Security**, and 
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=redmastersad&show_icons=true&bg_color=00000000&hide_border=true&title_color=58a6ff&icon_color=3fb950&text_color=8b949e" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=redmastersad&layout=compact&bg_color=00000000&hide_border=true&title_color=58a6ff&text_color=8b949e" height="165" alt="Top Languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
